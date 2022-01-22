@@ -86,3 +86,16 @@ A mod file (`.pak`) will be generated.<br>
 ## 6. Done!
 Place the `.pak` into the Paks folder and run the game!
 ![tutorial](https://user-images.githubusercontent.com/69258547/150639496-3b040771-1cea-4f09-bb32-ab7a7e1063d0.png)<br>
+
+## 7. Adjustment (Optional)
+You can adjust the position of the characters by `slide_offset` and `widen_xadvance` in the fnt importer.<br>
+
+e.g.<br>
+slide_offset=\[20,40\]<br>
+<img src = "https://raw.githubusercontent.com/matyalatte/FF7R-font-mod-tools/main/image/offset.jpg" width=392>
+<br>
+
+widen_xadvance=20<br>
+<img src = "https://raw.githubusercontent.com/matyalatte/FF7R-font-mod-tools/main/image/xadvance.jpg" width=392>
+<br>
+
