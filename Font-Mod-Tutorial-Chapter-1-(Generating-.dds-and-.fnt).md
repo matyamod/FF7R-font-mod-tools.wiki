@@ -7,10 +7,10 @@ In this tutorial, you will replace Normal size font with [Bakso Sapi Font](https
 In this chapter, you will make bitmap textures (`.dds`) and a font descriptor file (`.fnt`)<br>
 <br>
 ## Requirements
-
 - [BMFont](https://www.angelcode.com/products/bmfont/): Generates bitmap textures (`.dds`) and a font descriptor file (`.fnt`) from a font file (`.ttf` or `.otf`).
 - [NVIDIA Texture Tools](https://developer.nvidia.com/nvidia-texture-tools-exporter): Converts bitmap textures to BC5 format.
 - font file (`.ttf` or `.otf`): In this tutorial, we will use [BaksoSapi.otf](https://www.dafont.com/bakso-sapi.font).
+- `FF7R.bmfc` (included in [FF7R font mod tools](https://github.com/matyalatte/FF7R-font-mod-tools/releases))
 
 ## 1. Make Bitmaps and Font Descriptor
 First of all, you need to make bitmaps and a font descriptor with BMFont.
@@ -60,4 +60,4 @@ If you open the new `.dds` image with NVIDIA Texture Tools, you will see yellow 
 <br>
 <br>
 
-In the next chapter, you will replace font assets with `.dds` and `.fnt`.
+[In the next chapter](https://github.com/matyalatte/FF7R-font-mod-tools/wiki/Font-Mod-Tutorial-Chapter-2-(Replacing-Font-Assets)), you will replace font assets with `.dds` and `.fnt`.
