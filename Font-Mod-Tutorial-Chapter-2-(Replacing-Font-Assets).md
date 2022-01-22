@@ -59,7 +59,7 @@ Then, set these parameters.
 - new_uexp: Filename of a new uexp file.
 - first_page: This value will be added to all page ids in .fnt before importing them.
 
-In this tutorial, you will replace page 1 (`*-01.uexp`).<br>
+In this tutorial, you replaced page 1 (`*-01.uexp`).<br>
 So, set 1 to `first_page` <br>
 
 ![tutorial2_2_2](https://user-images.githubusercontent.com/69258547/150643083-4bbe8408-dc4d-493e-8abb-d5c5e328eff0.png)
