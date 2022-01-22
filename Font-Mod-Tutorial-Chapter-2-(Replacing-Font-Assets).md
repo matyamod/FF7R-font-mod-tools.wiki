@@ -1,4 +1,4 @@
-In [the chapter 1](https://github.com/matyalatte/FF7R-font-mod-tools/wiki/Font-Mod-Tutorial-Chapter-1-(Generating-.dds-and-.fnt)), you made bitmap textures (`.dds`) and a font descriptor file (`.fnt`).<br>
+In [chapter 1](https://github.com/matyalatte/FF7R-font-mod-tools/wiki/Font-Mod-Tutorial-Chapter-1-(Generating-.dds-and-.fnt)), you made bitmap textures (`.dds`) and a font descriptor file (`.fnt`).<br>
 ![tutorial2 3](https://user-images.githubusercontent.com/69258547/150639407-9cd383e7-00cf-48a5-a8be-d9521a31d42a.png)<br><br>
 
 In this chapter, you will replace font assets with `.dds` and `.fnt`.<br>
@@ -29,22 +29,22 @@ So, you can replace `*-00.uexp` and `*-02.uexp` as well, but I recommend replaci
 
 ## 2. Replace bitmap textures
 You will mod `U_Com_JP_SystemFontNormal4K-01.uexp` with `font_4Ktexture_replacer`.<br>
-(I think other DDS replacers will works as well.)<br>
+(I think other DDS replacers will work as well.)<br>
 
 ### 2.1. Edit `replace_texture.bat`
 Open `font_4Ktexture_replacer\replace_texture.bat` with a text editor.<br>
 Then, set these parameters.
 
 - uexp: Where `U_Com_JP_SystemFontNormal4K-01.uexp` is.
-- dds: The `.dds` file you made in the chapter 1.
-- new_uexp: File name of a new uexp file.
+- dds: The `.dds` file you made in chapter 1.
+- new_uexp: Filename of a new uexp file.
 
 ![tutorial2_2_1](https://user-images.githubusercontent.com/69258547/150642638-eddf7f0a-a70d-4bbb-b81f-f1f137c6da22.png)<br>
 
 ### 2.2. Run `replace_texture.bat`
 `font_4Ktexture_replacer\U_Com_JP_SystemFontNormal4K-01.uexp` will be generated.<br>
 <br>
-See [font_4Ktexture_replacer/readme.md](./font_4Ktexture_replacer/readme.md) if you want to know more about the texture replacer.<br>
+See [font_4Ktexture_replacer/readme.md](./font_4Ktexture_replacer/readme.md) if you want to learn more about the texture replacer.<br>
 <br>
 
 ## 3. Replace font descriptor
@@ -55,8 +55,8 @@ Open `fnt_importer\replace_texture.bat` with a text editor.<br>
 Then, set these parameters.
 
 - uexp:Where `SystemFontNormalJP4K.uexp` is.
-- fnt: The `.fnt` file you made in the chapter 1.
-- new_uexp: File name of a new uexp file.
+- fnt: The `.fnt` file you made in chapter 1.
+- new_uexp: Filename of a new uexp file.
 - first_page: This value will be added to all page ids in .fnt before importing them.
 
 In this tutorial, you will replace page 1 (`*-01.uexp`).<br>
@@ -67,7 +67,7 @@ So, set 1 to `first_page` <br>
 ### 3.2. Run `import_fnt.bat`
 `fnt_importer\SystemFontNormalJP4K.uexp` and `fnt_importer\SystemFontNormalJP4K.uasset` will be generated.<br>
 <br>
-See [fnt_importer/readme.md](./fnt_importer/readme.md) if you want to know more about the fnt importer.<br>
+See [fnt_importer/readme.md](./fnt_importer/readme.md) if you want to learn more about the fnt importer.<br>
 <br>
 
 ## 4. Make Mod Folder
