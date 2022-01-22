@@ -44,7 +44,7 @@ Then, set these parameters.
 ### 2.2. Run `replace_texture.bat`
 `font_4Ktexture_replacer\U_Com_JP_SystemFontNormal4K-01.uexp` will be generated.<br>
 <br>
-See [font_4Ktexture_replacer/readme.md](./font_4Ktexture_replacer/readme.md) if you want to learn more about the texture replacer.<br>
+See [font_4Ktexture_replacer/readme.md](https://github.com/matyalatte/FF7R-font-mod-tools/blob/main/font_4Ktexture_replacer/readme.md) if you want to learn more about the texture replacer.<br>
 <br>
 
 ## 3. Replace font descriptor
@@ -67,7 +67,7 @@ So, set 1 to `first_page` <br>
 ### 3.2. Run `import_fnt.bat`
 `fnt_importer\SystemFontNormalJP4K.uexp` and `fnt_importer\SystemFontNormalJP4K.uasset` will be generated.<br>
 <br>
-See [fnt_importer/readme.md](./fnt_importer/readme.md) if you want to learn more about the fnt importer.<br>
+See [fnt_importer/readme.md](https://github.com/matyalatte/FF7R-font-mod-tools/blob/main/fnt_importer/readme.md) if you want to learn more about the fnt importer.<br>
 <br>
 
 ## 4. Make Mod Folder
