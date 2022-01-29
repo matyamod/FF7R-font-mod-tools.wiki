@@ -20,11 +20,11 @@ In this tutorial, you will replace the following files.<br>
 - `Menu\Resident\Font\JP\SystemFontNormalJP4K.uexp`
 - `Menu\Resident\Font\JP\SystemFontNormalJP4K.uasset`
 
-There are 3 texture assets (`*-00.uexp`, `*-01.uexp`, and `*-02.uexp`) for Normal size font.<br>
+There are 3 texture assets (`*-00.uexp`, `*-01.uexp`, and `*-02.uexp`) for the Normal size font.<br>
 So, you can replace `*-00.uexp` and `*-02.uexp` as well, but I recommend replacing `*-01.uexp` because it has only Chinese characters.<br>
 <br>
-\* If your display language is Chinese or Korean, replace `JP` with them.<br>
-\* If you want to mod other font sizes, replace `Normal` with `Small`, `Large`, or `XLarge`.<br>
+\* If your display language is Chinese or Korean, replace `JP` with them (e.g. `U_Com_CN_SystemFontNormal4K-01.uexp`).<br>
+\* If you want to mod other font sizes, replace `Normal` with `Small`, `Large`, or `XLarge` (e.g. `U_Com_JP_SystemFontLarge4K-01.uexp`).<br>
 <br>
 
 ## 2. Replace bitmap textures
@@ -65,7 +65,7 @@ So, set 1 to `first_page` <br>
 ![tutorial2_2_2](https://user-images.githubusercontent.com/69258547/150643083-4bbe8408-dc4d-493e-8abb-d5c5e328eff0.png)
 
 ### 3.2. Run `import_fnt.bat`
-`fnt_importer\SystemFontNormalJP4K.uexp` and `fnt_importer\SystemFontNormalJP4K.uasset` will be generated.<br>
+New `SystemFontNormalJP4K.uexp` and `SystemFontNormalJP4K.uasset` will be generated in `fnt_importer`.<br>
 <br>
 See [fnt_importer/readme.md](https://github.com/matyalatte/FF7R-font-mod-tools/blob/main/fnt_importer/readme.md) if you want to learn more about the fnt importer.<br>
 <br>
@@ -74,17 +74,19 @@ See [fnt_importer/readme.md](https://github.com/matyalatte/FF7R-font-mod-tools/b
 Run `make_mod_folder.bat` (included in FF7R font mod tools).<br>
 A mod folder (`test_mod`) will be generated.<br>
 
-Place `font_4Ktexture_replacer\U_Com_JP_SystemFontNormal4K-01.uexp` into
+Place `U_Com_JP_SystemFontNormal4K-01.uexp` into
 `test_mod\End\Content\GameContents\Menu\Billboard\Common`.<br>
 
-Then, place `fnt_importer\SystemFontNormalJP4K.uexp` and `fnt_importer\SystemFontNormalJP4K.uasset` into `test_mod\End\Content\GameContents\Menu\Resident\Font\JP`.<br>
+Then, place `SystemFontNormalJP4K.uexp` and `SystemFontNormalJP4K.uasset` into `test_mod\End\Content\GameContents\Menu\Resident\Font\JP`.<br>
+<br>
 
 ## 5. Pack Mod Folder
 Pack `test_mod` with a packing tool.<br>
 A mod file (`.pak`) will be generated.<br>
+<br>
 
 ## 6. Done!
-Place the `.pak` into the Paks folder and run the game!
+Place the `.pak` into the Paks folder and run the game!<br>
 ![tutorial](https://user-images.githubusercontent.com/69258547/150639496-3b040771-1cea-4f09-bb32-ab7a7e1063d0.png)<br>
 
 ## 7. Adjustment (Optional)
